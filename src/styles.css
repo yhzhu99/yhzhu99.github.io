@@ -451,8 +451,13 @@
     transition: opacity 0.2s ease;
   }
 
-  .publication-image:hover .publication-image-action,
-  .publication-image:focus .publication-image-action {
+  @media (hover: hover) {
+    .publication-image:hover .publication-image-action {
+      opacity: 1;
+    }
+  }
+
+  .publication-image:focus-visible .publication-image-action {
     opacity: 1;
   }
 

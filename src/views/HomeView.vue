@@ -647,7 +647,7 @@ watch(activeTab, () => {
                       aria-label="View all news"
                       @click="showNewsModal = true"
                     >
-                      <span>All ({{ newsItems.length }})</span>
+                      <span>All</span>
                       <svg
                         class="h-3 w-3"
                         viewBox="0 0 24 24"
@@ -715,7 +715,7 @@ watch(activeTab, () => {
                     aria-label="View all publications"
                     @click="openAllPublications"
                   >
-                    <span>All ({{ publications.length }})</span>
+                    <span>All</span>
                     <svg
                       class="h-3.5 w-3.5"
                       viewBox="0 0 24 24"
@@ -1057,7 +1057,7 @@ watch(activeTab, () => {
                       aria-label="View all awards and honors"
                       @click="openServiceModal('Awards & Honors')"
                     >
-                      <span>All ({{ awards.length }})</span>
+                      <span>All</span>
                       <svg
                         class="h-3 w-3"
                         viewBox="0 0 24 24"
@@ -1130,7 +1130,7 @@ watch(activeTab, () => {
                       aria-label="View all talks and interviews"
                       @click="openServiceModal('Talks & Interviews')"
                     >
-                      <span>All ({{ talks.length }})</span>
+                      <span>All</span>
                       <svg
                         class="h-3 w-3"
                         viewBox="0 0 24 24"
